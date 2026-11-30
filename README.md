@@ -1,5 +1,7 @@
 # Buildkite MCP Extension for Zed
 
+QENEX LTD maintains this fork of [mcncl/zed-mcp-server-buildkite](https://github.com/mcncl/zed-mcp-server-buildkite). Upstream MIT copyright remains with the original authors; see [LICENSE](./LICENSE).
+
 Integrate Buildkite CI/CD with the [Zed editor](https://zed.dev) using the Model Context Protocol (MCP). This extension lets you view and interact with Buildkite pipelines, builds, jobs, and artifacts directly from Zed.
 
 ## Features
@@ -22,7 +24,7 @@ After installing the extension from the Zed marketplace, configure your Buildkit
   "context_servers": {
     "mcp-server-buildkite": {
       "settings": {
-        "buildkite_api_token": "your-buildkite-token-here",
+        "buildkite_api_token": "your-buildkite-token-here"
       }
     }
   }
@@ -36,4 +38,4 @@ Example queries:
 
 ## License
 
-MIT License — See the [LICENSE](./LICENSE) file for details.
+MIT License — See the [LICENSE](./LICENSE) file for details. Original work by Ben McNicholl.
